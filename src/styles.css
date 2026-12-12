@@ -30,6 +30,10 @@
  */
 
 @theme inline {
+  --color-paytm: oklch(0.75 0.14 225);
+  --color-phonepe: oklch(0.45 0.2 300);
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Roboto, Arial, sans-serif;
+  --font-serif: "Times New Roman", Times, serif;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
